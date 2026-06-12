@@ -259,7 +259,7 @@ if __name__ == "__main__":
                 ),
             ],
             locations=locations,
-            comments="Sub-events: 鏡音PARADISE3, KAITO PARADISE 2, MEIKO PARADISE インタネPARADISE2\nSimultaneous with UTAU PARADISE.",
+            comments="Sub-events: 鏡音PARADISE3, KAITO PARADISE 2, MEIKO PARADISE インタネPARADISE2\nSimultaneous with UTAU PARADISE, 刀剣の祭典.",
             last_edited="2026.06.12",
         )
 
@@ -284,7 +284,10 @@ if __name__ == "__main__":
                     )
                 ],
             ),
-            # Medium("", [Source("", (RT.Reliable, OT.Official))]),
+            Medium(
+                "extra04_150614_layout.pdf",
+                [Source(vopara_circle_list_url, (RT.Reliable, OT.Official))],
+            ),
             # Medium("", [Source("", (RT.Reliable, OT.Official))]),
         ]
         locations = [
@@ -326,212 +329,250 @@ if __name__ == "__main__":
         event.circles = retrieve_circles(event_name)
         events.append(event)
 
-    # i =   # ==== vopara-extra ====
-    # if i in active_events:
-    #     event_name = f"extra{i}"
-    #     print(f"Processing {event_name} ...")
-    #     vopara_index_url = ""
-    #     vopara_circle_list_url = ""
+    i = 5  # ==== vopara-extra5 ====
+    if i in active_events:
+        event_name = f"extra{i}"
+        print(f"Processing {event_name} ...")
+        vopara_index_url = (
+            "https://web.archive.org/web/20151230230959/http://ttc.ninja-web.net/vp-ex/"
+        )
+        vopara_circle_list_url = "http://ttc.ninja-web.net/vp-ex/vpex5-up3_list.htm"
 
-    #     media_ = [
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #     ]
-    #     locations = [
-    #         # Location(
-    #         #     iframe_url="",
-    #         #     description="",
-    #         #     sources=[
-    #         #         Source(
-    #         #             ,
-    #         #             (ReliabilityTypes.Reliable, OriginTypes.Official),
-    #         #         )
-    #         #     ],
-    #         # ),
-    #     ]
-    #     event = Event(
-    #         aliases=[
-    #             f"VOCALOID PARADISE 番外編{i}",
-    #             f"ボーパラ番外編{i}",
-    #             f"VOCALOID PARADISE ExtraEdition {i}",
-    #         ],
-    #         dates="",
-    #         media=media_,
-    #         sources=[
-    #             Source(
-    #                 f"Date: {vopara_index_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #             Source(
-    #                 f"Participating circles: {vopara_circle_list_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #         ],
-    #         locations=locations,
-    #         # comments="",
-    #         last_edited="2026.06.12",
-    #     )
+        media_ = [
+            Medium(
+                "extra05_20151230230959_vpex05.jpg",
+                [
+                    Source(
+                        "https://web.archive.org/web/20151230230959/http://ttc.ninja-web.net/vp-ex/",
+                        (RT.Reliable, OT.Official),
+                    )
+                ],
+                comments="チラシ絵：yoku様（かがみね茶）",
+            ),
+            Medium(
+                "extra05_160612_layout.pdf",
+                [Source(vopara_index_url, (RT.Reliable, OT.Official))],
+            ),
+            Medium(
+                "extra05_160612_circlelist.pdf",
+                [Source(vopara_index_url, (RT.Reliable, OT.Official))],
+            ),
+        ]
+        locations = [
+            Location(
+                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                description="名古屋国際会議場 イベントホール",
+                sources=[
+                    Source(
+                        vopara_index_url,
+                        (ReliabilityTypes.Reliable, OriginTypes.Official),
+                    )
+                ],
+            ),
+        ]
+        event = Event(
+            aliases=[
+                f"VOCALOID PARADISE 番外編{i}",
+                f"ボーパラ番外編{i}",
+                f"VOCALOID PARADISE ExtraEdition {i}",
+            ],
+            dates="2016.06.12",
+            media=media_,
+            sources=[
+                Source(
+                    f"Date: {vopara_index_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+                Source(
+                    "Participating circles: medium extra05_160612_circlelist.pdf",
+                    (RT.Reliable, OT.Official),
+                ),
+            ],
+            locations=locations,
+            comments="鏡音PARADISE5, KAITO PARADISE 4, MEIKO PARADISE 3, がくぽ PARADISE 2\nSimultaneous with UTAU PARADISE 3, 刀剣の祭典2, 鯰尾の祭典, 骨喰の祭典, 物吉の祭典.",
+            last_edited="2026.06.12",
+        )
 
-    #     # Retrieve circles
-    #     event.circles = retrieve_circles(event_name)
-    #     events.append(event)
+        # Retrieve circles
+        event.circles = retrieve_circles(event_name)
+        events.append(event)
 
-    # i =   # ==== vopara-extra ====
-    # if i in active_events:
-    #     event_name = f"extra{i}"
-    #     print(f"Processing {event_name} ...")
-    #     vopara_index_url = ""
-    #     vopara_circle_list_url = ""
+    i = 6  # ==== vopara-extra6 ====
+    if i in active_events:
+        event_name = f"extra{i}"
+        print(f"Processing {event_name} ...")
+        vopara_index_url = (
+            "https://web.archive.org/web/20161226044336/http://ttc.ninja-web.net/vp-ex/"
+        )
+        vopara_circle_list_url = "http://ttc.ninja-web.net/vp-ex/vpex6-up4_list.htm"
 
-    #     media_ = [
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #     ]
-    #     locations = [
-    #         # Location(
-    #         #     iframe_url="",
-    #         #     description="",
-    #         #     sources=[
-    #         #         Source(
-    #         #             ,
-    #         #             (ReliabilityTypes.Reliable, OriginTypes.Official),
-    #         #         )
-    #         #     ],
-    #         # ),
-    #     ]
-    #     event = Event(
-    #         aliases=[
-    #             f"VOCALOID PARADISE 番外編{i}",
-    #             f"ボーパラ番外編{i}",
-    #             f"VOCALOID PARADISE ExtraEdition {i}",
-    #         ],
-    #         dates="",
-    #         media=media_,
-    #         sources=[
-    #             Source(
-    #                 f"Date: {vopara_index_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #             Source(
-    #                 f"Participating circles: {vopara_circle_list_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #         ],
-    #         locations=locations,
-    #         # comments="",
-    #         last_edited="2026.06.12",
-    #     )
+        media_ = [
+            Medium(
+                "extra06_336564-75095.jpg",
+                [
+                    Source(
+                        "https://myfigurecollection.net/entry/336564",
+                        (RT.Likely, OT.External),
+                    )
+                ],
+            ),
+            Medium(
+                "extra06_170618_layout.pdf",
+                [Source(vopara_circle_list_url, (RT.Reliable, OT.Official))],
+            ),
+            # Medium("", [Source("", (RT.Reliable, OT.Official))]),
+        ]
+        locations = [
+            Location(
+                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                description="名古屋国際会議場 イベントホール",
+                sources=[
+                    Source(
+                        vopara_index_url,
+                        (ReliabilityTypes.Reliable, OriginTypes.Official),
+                    )
+                ],
+            ),
+        ]
+        event = Event(
+            aliases=[
+                f"VOCALOID PARADISE 番外編{i}",
+                f"ボーパラ番外編{i}",
+                f"VOCALOID PARADISE ExtraEdition {i}",
+            ],
+            dates="2017.06.18",
+            media=media_,
+            sources=[
+                Source(
+                    f"Date: {vopara_index_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+                Source(
+                    f"Participating circles: {vopara_circle_list_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+            ],
+            locations=locations,
+            comments="Sub-events: 鏡音PARADISE6, KAITO PARADISE 5, MEIKO PARADISE 4\nSimultaneous with UTAU PARADISE 4, 刀剣の祭典3, 鯰尾の祭典2, 骨喰の祭典2, 一期一振の祭典",
+            last_edited="2026.06.12",
+        )
 
-    #     # Retrieve circles
-    #     event.circles = retrieve_circles(event_name)
-    #     events.append(event)
+        # Retrieve circles
+        event.circles = retrieve_circles(event_name)
+        events.append(event)
 
-    # i =   # ==== vopara-extra ====
-    # if i in active_events:
-    #     event_name = f"extra{i}"
-    #     print(f"Processing {event_name} ...")
-    #     vopara_index_url = ""
-    #     vopara_circle_list_url = ""
+    i = 7   # ==== vopara-extra7 ====
+    if i in active_events:
+        event_name = f"extra{i}"
+        print(f"Processing {event_name} ...")
+        vopara_index_url = "http://ttc.ninja-web.net/vp-ex/vpex7-up5_list.htm"
+        vopara_circle_list_url = "http://ttc.ninja-web.net/vp-ex/vpex7-up5_list.htm"
 
-    #     media_ = [
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #     ]
-    #     locations = [
-    #         # Location(
-    #         #     iframe_url="",
-    #         #     description="",
-    #         #     sources=[
-    #         #         Source(
-    #         #             ,
-    #         #             (ReliabilityTypes.Reliable, OriginTypes.Official),
-    #         #         )
-    #         #     ],
-    #         # ),
-    #     ]
-    #     event = Event(
-    #         aliases=[
-    #             f"VOCALOID PARADISE 番外編{i}",
-    #             f"ボーパラ番外編{i}",
-    #             f"VOCALOID PARADISE ExtraEdition {i}",
-    #         ],
-    #         dates="",
-    #         media=media_,
-    #         sources=[
-    #             Source(
-    #                 f"Date: {vopara_index_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #             Source(
-    #                 f"Participating circles: {vopara_circle_list_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #         ],
-    #         locations=locations,
-    #         # comments="",
-    #         last_edited="2026.06.12",
-    #     )
+        media_ = [
+            Medium("extra07_180701_layout.pdf", [Source(vopara_index_url, (RT.Reliable, OT.Official))]),
+            # Medium("", [Source("", (RT.Reliable, OT.Official))]),
+            # Medium("", [Source("", (RT.Reliable, OT.Official))]),
+        ]
+        locations = [
+            Location(
+                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                description="名古屋国際会議場 イベントホール",
+                sources=[
+                    Source(
+                        vopara_index_url,
+                        (ReliabilityTypes.Reliable, OriginTypes.Official),
+                    )
+                ],
+            ),
+        ]
+        event = Event(
+            aliases=[
+                f"VOCALOID PARADISE 番外編{i}",
+                f"ボーパラ番外編{i}",
+                f"VOCALOID PARADISE ExtraEdition {i}",
+            ],
+            dates="2018.07.01",
+            media=media_,
+            sources=[
+                Source(
+                    f"Date: {vopara_index_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+                Source(
+                    f"Participating circles: {vopara_circle_list_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+            ],
+            locations=locations,
+            comments="Sub-events: 鏡音PARADISE7, KAITO PARADISE 6, MEIKO PARADISE 5, がくぽPARADISE3\nSimultaneous with UTAU PARADISE 5, 刀剣の祭典4, 鯰尾・骨喰の祭典3, 一期一振の祭典2, 三日月宗近の祭典",
+            last_edited="2026.06.12",
+        )
 
-    #     # Retrieve circles
-    #     event.circles = retrieve_circles(event_name)
-    #     events.append(event)
+        # Retrieve circles
+        event.circles = retrieve_circles(event_name)
+        events.append(event)
 
-    # i =   # ==== vopara-extra ====
-    # if i in active_events:
-    #     event_name = f"extra{i}"
-    #     print(f"Processing {event_name} ...")
-    #     vopara_index_url = ""
-    #     vopara_circle_list_url = ""
+    i = 8  # ==== vopara-extra8 ====
+    if i in active_events:
+        event_name = f"extra{i}"
+        print(f"Processing {event_name} ...")
+        vopara_index_url = "https://web.archive.org/web/20190204013751/http://ttc.ninja-web.net/vp-ex/"
+        vopara_circle_list_url = "http://ttc.ninja-web.net/nagoya-doujin-fes/circle_list2019.htm"
 
-    #     media_ = [
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #         # Medium("", [Source("", (RT.Reliable, OT.Official))]),
-    #     ]
-    #     locations = [
-    #         # Location(
-    #         #     iframe_url="",
-    #         #     description="",
-    #         #     sources=[
-    #         #         Source(
-    #         #             ,
-    #         #             (ReliabilityTypes.Reliable, OriginTypes.Official),
-    #         #         )
-    #         #     ],
-    #         # ),
-    #     ]
-    #     event = Event(
-    #         aliases=[
-    #             f"VOCALOID PARADISE 番外編{i}",
-    #             f"ボーパラ番外編{i}",
-    #             f"VOCALOID PARADISE ExtraEdition {i}",
-    #         ],
-    #         dates="",
-    #         media=media_,
-    #         sources=[
-    #             Source(
-    #                 f"Date: {vopara_index_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #             Source(
-    #                 f"Participating circles: {vopara_circle_list_url}",
-    #                 (RT.Reliable, OT.Official),
-    #             ),
-    #         ],
-    #         locations=locations,
-    #         # comments="",
-    #         last_edited="2026.06.12",
-    #     )
+        media_ = [
+            Medium("extra08_190519_circle-list.pdf", [Source(vopara_circle_list_url, (RT.Reliable, OT.Official))]),
+            Medium("extra08_190519_circle-list2.pdf", [Source(vopara_circle_list_url, (RT.Reliable, OT.Official))]),
+            # Medium("", [Source("", (RT.Reliable, OT.Official))]),
+        ]
+        locations = [
+            Location(
+                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                description="名古屋国際会議場 イベントホール",
+                sources=[
+                    Source(
+                        vopara_index_url,
+                        (ReliabilityTypes.Reliable, OriginTypes.Official),
+                    )
+                ],
+            ),
+        ]
+        event = Event(
+            aliases=[
+                f"VOCALOID PARADISE 番外編{i}",
+                f"ボーパラ番外編{i}",
+                f"VOCALOID PARADISE ExtraEdition {i}",
+            ],
+            dates="2019.05.19",
+            media=media_,
+            sources=[
+                Source(
+                    f"Date: {vopara_index_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+                Source(
+                    f"Participating circles: {vopara_circle_list_url}",
+                    (RT.Reliable, OT.Official),
+                ),
+            ],
+            locations=locations,
+            comments="Sub-events: 鏡音PARADISE8, KAITO PARADISE 7, MEIKO PARADISE 6, カイメイPARADISE（KAITO×MEIKO）, GUMI PARADISE 2（GUMI生誕10周年記念）\nSimultaneous with UTAU PARADISE 6, 刀剣の祭典5, 鯰尾・骨喰の祭典4, 一期一振の祭典3, 三日月宗近の祭典2, 千年クエスト, フラワーナイトガーデン",
+            last_edited="2026.06.13",
+        )
 
-    #     # Retrieve circles
-    #     event.circles = retrieve_circles(event_name)
-    #     events.append(event)
+        # Retrieve circles
+        event.circles = retrieve_circles(event_name)
+        events.append(event)
 
     # ==== event group ====
     media = [
+        Medium("eg_banner.jpg",
+               [Source("http://ttc.ninja-web.net/vp-ex/", (RT.Reliable, OT.Official))]),
+        Medium("eg_banner2.jpg",
+               [Source("http://ttc.ninja-web.net/vp-ex/", (RT.Reliable, OT.Official))]),
+        Medium("eg_banner3.jpg",
+               [Source("http://ttc.ninja-web.net/vp-ex/", (RT.Reliable, OT.Official))]),
+        Medium("eg_banner4.jpg",
+               [Source("http://ttc.ninja-web.net/vp-ex/", (RT.Reliable, OT.Official))]),
         # Medium("",
         #        [Source("", (RT.Reliable, OT.Official))]),
         # Medium("",
@@ -539,10 +580,16 @@ if __name__ == "__main__":
         # Medium("",
         #        [Source("", (RT.Reliable, OT.Official))]),
     ]
-    links = []
+    links = ["http://ttc.ninja-web.net/vp-ex/"]
 
     event_group = EventGroup(
-        aliases=["VOCALOID PARADISE", "ボーパラ", "vo-para"],
+        aliases=[
+                "VOCALOID PARADISE 番外編",
+                "ボーパラ番外編",
+                "VOCALOID PARADISE ExtraEdition",
+                "VOCALOID PARADISE Bangaihen",
+                "VO-PARA Bangaihen",
+        ],
         events=events,
         media=media,
         links=links,
@@ -553,8 +600,8 @@ if __name__ == "__main__":
             # ),
         ],
         # comments=None,
-        # description=None,
-        last_edited="2026.06.12",
+        description="Features several sub-events, such as 鏡音PARADISE, KAITO PARADISE, MEIKO PARADISE, がくぽPARADISE, GUMI PARADISE, GUMIYA PARADISE, インタネPARADISE.",
+        last_edited="2026.06.13",
     )
 
     print(f"Saving {Path(__file__).stem} database...")

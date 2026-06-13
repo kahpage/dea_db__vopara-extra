@@ -151,7 +151,7 @@ if __name__ == "__main__":
 
         media_ = [
             Medium(
-                "extra2_20130220172703_vo-para_ex02.jpg",
+                "extra02_20130220172703_vo-para_ex02.jpg",
                 [Source(vopara_index_url, (RT.Reliable, OT.Official))],
                 comments="ボーパラ番外編２チラシ絵　　春アキ 様 （速口スペル）",
             ),

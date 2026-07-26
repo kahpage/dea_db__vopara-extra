@@ -98,7 +98,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3261.8801606723646!2d136.89817667562141!3d35.15960937276009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6003773304255e3f%3A0xd4139c5263a87615!2zSmFwYW4sIOOAkjQ2MC0wMDExIEFpY2hpLCBOYWdveWEsIE5ha2EgV2FyZCwgxYxzdSwgMi1jaMWNbWXiiJIxOSDmhJvnn6XnnIzkuK3lsI_kvIHmpa3npo_npYnkvJrppKg!5e0!3m2!1sen!2sfr!4v1781286925511!5m2!1sen!2sfr",
+                coordinates=(35.1590924, 136.9298891),
+                address="2 Chome-6-3 Fukiage, Chikusa Ward, Nagoya, Aichi 464-0856, Japan",
                 description="名古屋中小企業福祉会館６階ホール",
                 sources=[
                     Source(
@@ -106,6 +107,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkq7ADwtY0_LzlU3mk0DFlmJeNo1bo9bpZ2vqyiopbdHLCB4zA_pSkSpa9YKGQsJgPRhkx6a0R8e8OPBlstCq-5saYTJ5-avtnX6fZR-cI6YHIZgV7pYeOLMsw_PDlSU2wW-9f9=s0?imgmax=0",
+                url="https://maps.app.goo.gl/5QerDbUB3hz5Xcjq9",
             ),
         ]
         event = Event(
@@ -166,7 +170,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3261.437129685104!2d136.8818411804513!3d35.17065601254546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600376dc4791c681%3A0x862a713c2f107a48!2zSmFwYW4sIOOAkjQ1MC0wMDAyIEFpY2hpLCBOYWdveWEsIE5ha2FtdXJhIFdhcmQsIE1laWVraSwgNC1jaMWNbWXiiJI04oiSMzgg5oSb55-l55yM55Sj5qWt5Yq05YON44K744Oz44K_44O877yI44Km44Kk44Oz44Kv44GC44GE44Gh77yJ!5e0!3m2!1sen!2sfr!4v1781203309542!5m2!1sen!2sfr",
+                coordinates=(35.1708859, 136.8837218),
+                address="4-chōme-4-38 Meieki, Nakamura Ward, Nagoya, Aichi 450-0002, Japan",
                 description="愛知県産業労働センター（ウインクあいち）６階展示場",
                 sources=[
                     Source(
@@ -174,6 +179,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://streetviewpixels-pa.googleapis.com/v1/thumbnail?output=thumbnail&cb_client=maps_sv.tactile.gps&panoid=plEI7dd2WTUE58egOJKX3g&w=1177&h=1300&yaw=170&pitch=-40",
+                url="https://maps.app.goo.gl/6F2N7Dtys66bRMQQ9",
             ),
         ]
         event = Event(
@@ -230,7 +238,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3261.437129685104!2d136.8818411804513!3d35.17065601254546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600376dc4791c681%3A0x862a713c2f107a48!2zSmFwYW4sIOOAkjQ1MC0wMDAyIEFpY2hpLCBOYWdveWEsIE5ha2FtdXJhIFdhcmQsIE1laWVraSwgNC1jaMWNbWXiiJI04oiSMzgg5oSb55-l55yM55Sj5qWt5Yq05YON44K744Oz44K_44O877yI44Km44Kk44Oz44Kv44GC44GE44Gh77yJ!5e0!3m2!1sen!2sfr!4v1781203309542!5m2!1sen!2sfr",
+                coordinates=(35.1708859, 136.8837218),
+                address="4-chōme-4-38 Meieki, Nakamura Ward, Nagoya, Aichi 450-0002, Japan",
                 description="愛知県名古屋市熱田区熱田西町1番1号名古屋国際会議場 イベントホール",
                 sources=[
                     Source(
@@ -238,6 +247,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://streetviewpixels-pa.googleapis.com/v1/thumbnail?output=thumbnail&cb_client=maps_sv.tactile.gps&panoid=plEI7dd2WTUE58egOJKX3g&w=1177&h=1300&yaw=170&pitch=-40",
+                url="https://maps.app.goo.gl/6F2N7Dtys66bRMQQ9",
             ),
         ]
         event = Event(
@@ -292,7 +304,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                coordinates=(35.1316493, 136.895784),
+                address="1-1 Atsuta Nishimachi, Atsuta Ward, Nagoya, Aichi 456-0036, Japan",
                 description="名古屋国際会議場 イベントホール",
                 sources=[
                     Source(
@@ -300,6 +313,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktkJOUF1Dj75m5uf1NOu4f4ZSJqePSniPmQ-lFQLZKHHxYlMXIXqwIYRDL1Pz6uwvqNAVoxKFi8CsA2ShNX_STmUZUEoRQOhzKg37OkNQAgQS_TmjI_P2eocrZPK8YLDcj5hIMRA=s0?imgmax=0",
+                url="https://maps.app.goo.gl/ZKEKnswpsBoZELkp6",
             ),
         ]
         event = Event(
@@ -360,7 +376,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                coordinates=(35.1316493, 136.895784),
+                address="1-1 Atsuta Nishimachi, Atsuta Ward, Nagoya, Aichi 456-0036, Japan",
                 description="名古屋国際会議場 イベントホール",
                 sources=[
                     Source(
@@ -368,6 +385,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktkJOUF1Dj75m5uf1NOu4f4ZSJqePSniPmQ-lFQLZKHHxYlMXIXqwIYRDL1Pz6uwvqNAVoxKFi8CsA2ShNX_STmUZUEoRQOhzKg37OkNQAgQS_TmjI_P2eocrZPK8YLDcj5hIMRA=s0?imgmax=0",
+                url="https://maps.app.goo.gl/ZKEKnswpsBoZELkp6",
             ),
         ]
         event = Event(
@@ -424,7 +444,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                coordinates=(35.1316493, 136.895784),
+                address="1-1 Atsuta Nishimachi, Atsuta Ward, Nagoya, Aichi 456-0036, Japan",
                 description="名古屋国際会議場 イベントホール",
                 sources=[
                     Source(
@@ -432,6 +453,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktkJOUF1Dj75m5uf1NOu4f4ZSJqePSniPmQ-lFQLZKHHxYlMXIXqwIYRDL1Pz6uwvqNAVoxKFi8CsA2ShNX_STmUZUEoRQOhzKg37OkNQAgQS_TmjI_P2eocrZPK8YLDcj5hIMRA=s0?imgmax=0",
+                url="https://maps.app.goo.gl/ZKEKnswpsBoZELkp6",
             ),
         ]
         event = Event(
@@ -475,7 +499,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                coordinates=(35.1316493, 136.895784),
+                address="1-1 Atsuta Nishimachi, Atsuta Ward, Nagoya, Aichi 456-0036, Japan",
                 description="名古屋国際会議場 イベントホール",
                 sources=[
                     Source(
@@ -483,6 +508,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktkJOUF1Dj75m5uf1NOu4f4ZSJqePSniPmQ-lFQLZKHHxYlMXIXqwIYRDL1Pz6uwvqNAVoxKFi8CsA2ShNX_STmUZUEoRQOhzKg37OkNQAgQS_TmjI_P2eocrZPK8YLDcj5hIMRA=s0?imgmax=0",
+                url="https://maps.app.goo.gl/ZKEKnswpsBoZELkp6",
             ),
         ]
         event = Event(
@@ -526,7 +554,8 @@ if __name__ == "__main__":
         ]
         locations = [
             Location(
-                iframe_url="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3263.000972522528!2d136.8957839758592!3d35.13164927276959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600379fe92208121%3A0xc830505a7700eaa6!2sNagoya%20Congress%20Center!5e0!3m2!1sen!2sfr!4v1781211470110!5m2!1sen!2sfr",
+                coordinates=(35.1316493, 136.895784),
+                address="1-1 Atsuta Nishimachi, Atsuta Ward, Nagoya, Aichi 456-0036, Japan",
                 description="名古屋国際会議場 イベントホール",
                 sources=[
                     Source(
@@ -534,6 +563,9 @@ if __name__ == "__main__":
                         (ReliabilityTypes.Reliable, OriginTypes.Official),
                     )
                 ],
+                # comments=None,
+                imageUrl="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktkJOUF1Dj75m5uf1NOu4f4ZSJqePSniPmQ-lFQLZKHHxYlMXIXqwIYRDL1Pz6uwvqNAVoxKFi8CsA2ShNX_STmUZUEoRQOhzKg37OkNQAgQS_TmjI_P2eocrZPK8YLDcj5hIMRA=s0?imgmax=0",
+                url="https://maps.app.goo.gl/ZKEKnswpsBoZELkp6",
             ),
         ]
         event = Event(

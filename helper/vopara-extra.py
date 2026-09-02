@@ -67,10 +67,10 @@ def retrieve_circles(event_name: str) -> list[Circle]:
 
 if __name__ == "__main__":
     events: list[Event] = []
-    active_events: list[int | str] = list(range(1, 14 + 1))
+    disabled_events: list[int | str] = []
 
     i = 1  # ==== vopara-extra1 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = "https://web.archive.org/web/20120309003013/http://ttc.ninja-web.net:80/vo-para/index.html"
@@ -145,7 +145,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 2  # ==== vopara-extra2 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = "https://web.archive.org/web/20130220172703/http://ttc.ninja-web.net/vo-para/index.html"
@@ -212,7 +212,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 3  # ==== vopara-extra3 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = None
@@ -280,7 +280,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 4  # ==== vopara-extra4 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = "https://web.archive.org/web/20150415155731/http://ttc.ninja-web.net/vo-para/schedule.htm"
@@ -346,7 +346,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 5  # ==== vopara-extra5 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = (
@@ -418,7 +418,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 6  # ==== vopara-extra6 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = (
@@ -486,7 +486,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 7   # ==== vopara-extra7 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = "http://ttc.ninja-web.net/vp-ex/vpex7-up5_list.htm"
@@ -541,7 +541,7 @@ if __name__ == "__main__":
         events.append(event)
 
     i = 8  # ==== vopara-extra8 ====
-    if i in active_events:
+    if i not in disabled_events:
         event_name = f"extra{i}"
         print(f"Processing {event_name} ...")
         vopara_index_url = "https://web.archive.org/web/20190204013751/http://ttc.ninja-web.net/vp-ex/"
